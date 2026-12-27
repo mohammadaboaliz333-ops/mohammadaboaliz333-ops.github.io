@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Stickman Studio Manager: the publishing tool of FRAME 23 STUDIO</title>
+<meta name="description" content="Stickman Studio Manager is a private desktop tool. It uploads and schedules FRAME 23 STUDIO’s own animated stories on its two YouTube channels and reads their statistics.">
+<link rel="canonical" href="https://mohammadaboaliz333-ops.github.io/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+<p class="brand"><span class="led" aria-hidden="true">1</span><a href="./">Stickman Studio Manager</a></p>
+<nav aria-label="Main"><ul class="panel"><li><a href="./" aria-current=page><span class="btn" aria-hidden="true">1</span><span class="lbl">Home</span></a></li><li><a href="privacy.html"><span class="btn" aria-hidden="true">2</span><span class="lbl">Privacy Policy</span></a></li><li><a href="terms.html"><span class="btn" aria-hidden="true">3</span><span class="lbl">Terms of Service</span></a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero">
+<div class="hero-text">
+<h1>Stickman Studio Manager</h1>
+<p class="lead">A private desktop tool that puts FRAME 23 STUDIO’s own animated stories on its two YouTube channels, then reads how each story did.</p>
+<p>The studio makes short stickman mysteries, each one in an Arabic and an English version. This tool takes a finished video, uploads it to the channel of its language, sets the time it goes public, and collects that channel’s statistics so that the next story can be better.</p>
+<p>It runs on the studio’s own computer. There is nothing to download, no account to create and no sign-in on this website.</p>
+</div>
+<figure class="hero-pic">
+<img src="corridor.jpg" width="864" height="1536" alt="A drawn scene seen from inside a lift: the display shows floor 8, the doors are open, and an old man stands at the far end of a dim corridor.">
+<figcaption>Floor 8 of a seven-floor building. From <cite>The Missing Floor</cite>, a test film by the studio.</figcaption>
+</figure>
+</section>
+
+<section class="wide" aria-labelledby="perm">
+<h2 id="perm">What it asks Google for, and why</h2>
+<p class="intro">The channel owner signs in with Google once per channel and approves three permissions. Each one has a single job.</p>
+<dl class="perms">
+<div>
+<dt>Upload videos <code>youtube.upload</code></dt>
+<dd>Sends one finished video with its title, description, tags and language. It arrives as private, with the date and time at which YouTube makes it public.</dd>
+<dd class="limit">The tool refuses every other kind of change: no editing, deleting or commenting.</dd>
+</div>
+<div>
+<dt>View the channel <code>youtube.readonly</code></dt>
+<dd>Checks before each upload that the signed-in channel is the right one, follows the upload until YouTube confirms it, and reads views, likes and comment counts.</dd>
+<dd class="limit">It does not read the text of comments or who wrote them.</dd>
+</div>
+<div>
+<dt>View the channel’s reports <code>yt-analytics.readonly</code></dt>
+<dd>Reads watch time, the points where viewers leave, shares, new subscribers, countries, traffic sources, and age and gender shares.</dd>
+<dd class="limit">YouTube supplies these as totals. No single viewer can be recognised.</dd>
+</div>
+</dl>
+</section>
+
+<section class="who" aria-labelledby="who">
+<figure>
+<img src="lift.jpg" width="864" height="1080" loading="lazy" alt="A drawn character in an orange hoodie, seen from behind, looks out of a lift at a dark lobby. The display shows floor 1.">
+</figure>
+<div>
+<h2 id="who">Who uses it</h2>
+<p>Only FRAME 23 STUDIO, and only for these two channels:</p>
+<ul class="channels">
+<li><a href="https://www.youtube.com/@unfinished.talesh"><strong>Unfinished.Taleshq</strong> English stories</a></li>
+<li><a href="https://www.youtube.com/@hekaya.naqsaa"><strong lang="ar" dir="rtl">حكاية ناقصة</strong> Arabic stories</a></li>
+</ul>
+<p>The tool compares the signed-in channel with this list. If another channel was picked by mistake, it saves nothing and uploads nothing.</p>
+</div>
+</section>
+
+<section class="wide data" aria-labelledby="data">
+<h2 id="data">Where the data stays</h2>
+<div class="cols">
+<p>Sign-in keys are encrypted and statistics are kept in a small database, both on the studio’s computer. Nothing is sold, and nothing is used for advertising. The studio plans its stories with an AI assistant, which reads the statistics but never the keys.</p>
+<p>The owner can disconnect a channel at any moment. The tool then cancels the permission at Google and deletes the statistics it stored. The <a href="privacy.html">Privacy Policy</a> lists every kind of data, how long it is kept and how to have it deleted. The <a href="terms.html">Terms of Service</a> cover the use of the tool.</p>
+</div>
+</section>
+
+</main>
+<footer class="wood">
+<div class="wood-in">
+<div>
+<p class="foot-name">Stickman Studio Manager</p>
+<p>A private tool of FRAME 23 STUDIO.<br>Contact: <a href="mailto:mohammadaboaliz333@gmail.com">mohammadaboaliz333@gmail.com</a></p>
+</div>
+<ul class="foot-links">
+<li><a href="./">Home</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+</ul>
+<p class="small">Stickman Studio Manager uses YouTube API Services. It is an independent tool and is not made, sponsored or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
+</div>
+</footer>
+</body>
+</html>
